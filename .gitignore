@@ -1,0 +1,14 @@
+# Legacy backups & uncropped high-res source photos
+assets/originals/
+.antislop-pixel/
+
+# Local tooling, QA screenshots & editor configs
+.impeccable/
+.vercel/
+.vscode/
+
+# OS & log files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

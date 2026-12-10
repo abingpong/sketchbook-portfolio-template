@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 510" width="720" height="510">
+  <rect width="720" height="510" fill="#FFFDF7"/>
+  <rect x="24" y="24" width="672" height="462" rx="22" fill="#FFD6E5" stroke="#2C1620" stroke-width="6"/>
+  <rect x="44" y="44" width="632" height="422" rx="16" fill="#FFFDF7" stroke="#2C1620" stroke-width="4"/>
+  <rect x="210" y="88" width="300" height="44" rx="22" fill="#C6F3DF" stroke="#2C1620" stroke-width="4"/>
+  <text x="360" y="117" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="800" fill="#194534">LEADERSHIP RECOGNITION</text>
+  <text x="360" y="210" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="800" fill="#2C1620">Annual Tech Competition</text>
+  <text x="360" y="264" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#5C3B49">Event Coordinator · Student Engineering Union</text>
+  <path d="M180 344 H540" stroke="#2C1620" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/>
+  <circle cx="574" cy="378" r="46" fill="#FFE58F" stroke="#2C1620" stroke-width="4"/>
+  <path d="M574 352 L582 370 L602 372 L587 385 L591 404 L574 394 L557 404 L561 385 L546 372 L566 370 Z" fill="#FFFDF7" stroke="#2C1620" stroke-width="3"/>
+</svg>

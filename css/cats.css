@@ -1,0 +1,336 @@
+/* ================= HAND-DRAWN CARTOON CATS & FULL-WIDTH SIDEWALK ================= */
+
+.hero-cat-mount {
+  position: absolute;
+  right: -14px;
+  bottom: -16px;
+  z-index: 4;
+}
+
+.cat-actor {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  background: transparent;
+  border: 0;
+  padding: 6px;
+  min-width: 64px;
+  min-height: 64px;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  transform-origin: center bottom;
+}
+
+.cat-actor:focus-visible {
+  outline: 3px solid var(--berry);
+  outline-offset: 2px;
+  border-radius: 18px;
+}
+
+.cat-svg {
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(3px 3px 0 rgba(44, 22, 32, 0.25));
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cat-actor:hover .cat-svg {
+  transform: translateY(-4px) scale(1.05);
+}
+
+.cat-actor.is-greeting .cat-svg {
+  animation: cat-greet 0.72s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.cat-actor.is-greeting .cat-paw-wave {
+  animation: paw-wave 0.68s ease-in-out;
+  transform-origin: 76% 68%;
+}
+
+.cat-actor.is-hopping .cat-svg {
+  animation: cat-hop 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cat-actor.is-petting .cat-svg {
+  animation: cat-purr 0.42s ease-in-out infinite alternate;
+}
+
+.cat-actor .cat-eyes-happy,
+.cat-actor .cat-purr-marks {
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+
+.cat-actor.is-petting .cat-eyes-open,
+.cat-actor.is-bliss .cat-eyes-open {
+  opacity: 0;
+}
+
+.cat-actor.is-petting .cat-eyes-happy,
+.cat-actor.is-bliss .cat-eyes-happy,
+.cat-actor.is-petting .cat-purr-marks {
+  opacity: 1;
+}
+
+.cat-actor.is-petting .cat-blush {
+  opacity: 0.95;
+}
+
+.cat-tail {
+  transform-origin: 24% 72%;
+  animation: tail-sway 2.6s ease-in-out infinite alternate;
+}
+
+.cat-actor.is-walking .cat-leg-a {
+  transform-origin: 36% 78%;
+  animation: leg-step 0.38s ease-in-out infinite alternate;
+}
+
+.cat-actor.is-walking .cat-leg-b {
+  transform-origin: 62% 78%;
+  animation: leg-step 0.38s ease-in-out infinite alternate-reverse;
+}
+
+/* Chunky Comic Speech Bubble */
+.cat-bubble {
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 50%;
+  transform: translate(-50%, 6px) scale(0.92);
+  padding: 5px 12px;
+  border-radius: 14px;
+  background: var(--paper-cream);
+  border: 2.5px solid var(--ink);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 3px 3px 0 var(--ink);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 6;
+  transition: opacity 0.18s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cat-bubble::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: var(--ink);
+}
+
+.cat-actor.has-bubble .cat-bubble {
+  opacity: 1;
+  transform: translate(-50%, 0) scale(1);
+}
+
+/* Floating SVG Hearts Burst */
+.cat-hearts {
+  position: absolute;
+  inset: -24px -10px auto;
+  height: 44px;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.cat-heart-particle {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 17px;
+  height: 17px;
+  fill: var(--pink-pop);
+  stroke: var(--ink);
+  stroke-width: 1.8;
+  animation: heart-float 0.85s ease-out forwards;
+}
+
+/* ================= FULL-WIDTH EDGE-TO-EDGE CAT SIDEWALK ================= */
+.cat-sanctuary {
+  background: linear-gradient(180deg, var(--paper) 0%, #FFE4EE 100%);
+  padding: 28px 0 0;
+  border-bottom: 2.5px solid var(--ink);
+}
+
+.sanctuary-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.sanctuary-title {
+  font-size: 1.35rem;
+  margin-bottom: 2px;
+}
+
+.sanctuary-hint {
+  color: var(--ink-soft);
+  font-size: 0.94rem;
+}
+
+/* Full-bleed edge-to-edge width across entire viewport */
+.cat-promenade {
+  position: relative;
+  width: 100%;
+  height: 172px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.promenade-scenery {
+  position: absolute;
+  inset: auto 0 26px;
+  height: 26px;
+  pointer-events: none;
+  opacity: 0.72;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='26' viewBox='0 0 140 26'%3E%3Cpath d='M0 24 Q14 14 28 24 T56 24 T84 24 T112 24 T140 24' fill='none' stroke='%232C1620' stroke-width='2'/%3E%3Ccircle cx='35' cy='12' r='4.5' fill='%23FFE58F' stroke='%232C1620' stroke-width='1.8'/%3E%3Ccircle cx='98' cy='10' r='5' fill='%23FFFFFF' stroke='%232C1620' stroke-width='1.8'/%3E%3Ccircle cx='98' cy='10' r='2' fill='%23FF6B9F'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: left bottom;
+}
+
+.promenade-meadow {
+  position: absolute;
+  inset: auto 0 0;
+  height: 26px;
+  background: var(--mint);
+  border-top: 2.5px solid var(--ink);
+  pointer-events: none;
+}
+
+.promenade-cats {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.promenade-slot {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  will-change: transform;
+  pointer-events: auto;
+}
+
+.promenade-slot.is-flipped .cat-svg {
+  transform: scaleX(-1);
+}
+
+.promenade-slot.is-flipped .cat-actor:hover .cat-svg {
+  transform: scaleX(-1) translateY(-4px) scale(1.05);
+}
+
+.promenade-treats {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.treat-item {
+  position: absolute;
+  bottom: 18px;
+  width: 30px;
+  height: 24px;
+  transform: translateX(-50%);
+  animation: treat-drop 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ================= KEYFRAMES ================= */
+@keyframes cat-greet {
+  0% {
+    opacity: 0;
+    transform: translateY(18px) scale(0.85);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(-5px) scale(1.04);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes paw-wave {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-18deg); }
+  50% { transform: rotate(12deg); }
+  75% { transform: rotate(-14deg); }
+}
+
+@keyframes cat-hop {
+  0% { transform: translateY(0) scale(1, 1); }
+  35% { transform: translateY(-18px) scale(0.95, 1.07); }
+  70% { transform: translateY(2px) scale(1.05, 0.94); }
+  100% { transform: translateY(0) scale(1, 1); }
+}
+
+@keyframes cat-purr {
+  0% { transform: translateY(0) scale(1.03, 0.96); }
+  100% { transform: translateY(-2px) scale(0.99, 1.02); }
+}
+
+@keyframes tail-sway {
+  0% { transform: rotate(-8deg); }
+  100% { transform: rotate(10deg); }
+}
+
+@keyframes leg-step {
+  0% { transform: translateY(0) rotate(-7deg); }
+  100% { transform: translateY(-2px) rotate(8deg); }
+}
+
+@keyframes heart-float {
+  0% {
+    opacity: 0;
+    transform: translate(var(--hx, 0px), 4px) scale(0.6);
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--hx, 0px), -36px) scale(1.1);
+  }
+}
+
+@keyframes treat-drop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -44px) scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-cat-mount {
+    right: 4px;
+    bottom: -14px;
+  }
+
+  .cat-promenade {
+    height: 152px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cat-tail,
+  .cat-leg-a,
+  .cat-leg-b,
+  .cat-actor.is-greeting .cat-svg,
+  .cat-actor.is-greeting .cat-paw-wave,
+  .cat-actor.is-petting .cat-svg {
+    animation: none !important;
+  }
+}

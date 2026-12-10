@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 997" width="700" height="997">
+  <g stroke="#2C1620" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Jacket & Torso -->
+    <path d="M222 500 C186 520, 152 608, 134 736 C166 754, 198 748, 224 720 L238 612 L236 912 L470 912 L468 614 L528 574 C562 552, 588 504, 594 446 C598 412, 558 402, 540 434 L486 500 Z" fill="#FFE58F"/>
+    <!-- Shirt Collar & Tee -->
+    <path d="M294 494 L350 568 L408 494 Z" fill="#FFFDF7"/>
+    <path d="M270 494 L318 572 L350 538 L382 572 L430 494 Z" fill="#FFD6E5"/>
+    <!-- Pocket Badge & Stitching -->
+    <rect x="378" y="612" width="66" height="44" rx="12" fill="#FFFDF7"/>
+    <circle cx="411" cy="634" r="10" fill="#FF6B9F" stroke-width="6"/>
+    <!-- Waving Hand -->
+    <circle cx="570" cy="414" r="34" fill="#FFE7CE"/>
+    <path d="M554 384 V358 M572 380 V350 M590 388 V364" fill="none" stroke-width="8"/>
+    <!-- Left Hand at Pocket -->
+    <circle cx="176" cy="744" r="28" fill="#FFE7CE"/>
+    <!-- Neck & Head -->
+    <rect x="322" y="424" width="56" height="74" rx="22" fill="#FFE7CE"/>
+    <!-- Back Hair -->
+    <path d="M236 300 C230 190, 470 190, 464 300 L474 432 C474 456, 226 456, 226 432 Z" fill="#5C3B49"/>
+    <!-- Face -->
+    <ellipse cx="350" cy="316" rx="92" ry="102" fill="#FFE7CE"/>
+    <!-- Bangs & Hair Top -->
+    <path d="M254 294 C264 218, 438 218, 446 296 C410 264, 314 264, 254 294 Z" fill="#5C3B49"/>
+    <!-- Glasses -->
+    <circle cx="314" cy="320" r="26" fill="none" stroke-width="7"/>
+    <circle cx="386" cy="320" r="26" fill="none" stroke-width="7"/>
+    <path d="M340 318 H360" fill="none" stroke-width="7"/>
+    <!-- Eyes & Blush -->
+    <circle cx="314" cy="320" r="7" fill="#2C1620" stroke="none"/>
+    <circle cx="386" cy="320" r="7" fill="#2C1620" stroke="none"/>
+    <ellipse cx="292" cy="346" rx="14" ry="8" fill="#FF8BB6" stroke="none" opacity="0.7"/>
+    <ellipse cx="408" cy="346" rx="14" ry="8" fill="#FF8BB6" stroke="none" opacity="0.7"/>
+    <!-- Smile -->
+    <path d="M332 362 Q350 382 368 362" fill="none" stroke-width="7"/>
+    <!-- Soft Fade Skirt / Bottom -->
+    <rect x="234" y="886" width="238" height="70" rx="20" fill="#C6F3DF"/>
+  </g>
+</svg>

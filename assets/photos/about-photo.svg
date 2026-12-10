@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <rect width="900" height="600" fill="#FFF0F5"/>
+  <!-- Soft studio wall & window -->
+  <rect x="520" y="64" width="290" height="230" rx="22" fill="#FFFDF7" stroke="#2C1620" stroke-width="6"/>
+  <path d="M665 64 V294 M520 179 H810" stroke="#2C1620" stroke-width="5"/>
+  <circle cx="745" cy="122" r="24" fill="#FFE58F" stroke="#2C1620" stroke-width="5"/>
+  <!-- Maker & Speaker Character behind podium/desk -->
+  <g stroke="#2C1620" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M220 220 C216 140, 384 140, 380 220 L386 310 H214 Z" fill="#5C3B49"/>
+    <ellipse cx="300" cy="232" rx="64" ry="72" fill="#FFE7CE"/>
+    <path d="M236 218 C246 164, 356 164, 364 218 C338 196, 266 196, 236 218 Z" fill="#5C3B49"/>
+    <circle cx="274" cy="234" r="18" fill="none" stroke-width="5"/>
+    <circle cx="326" cy="234" r="18" fill="none" stroke-width="5"/>
+    <path d="M292 234 H308" stroke-width="5"/>
+    <circle cx="274" cy="234" r="5" fill="#2C1620" stroke="none"/>
+    <circle cx="326" cy="234" r="5" fill="#2C1620" stroke="none"/>
+    <path d="M286 266 Q300 280 314 266" fill="none" stroke-width="5"/>
+    <path d="M204 352 C204 316, 396 316, 396 352 L416 440 H184 Z" fill="#C6F3DF"/>
+    <!-- Workbench / Podium -->
+    <rect x="86" y="424" width="728" height="120" rx="22" fill="#FFE58F"/>
+    <!-- Mic / Prototype Board on Desk -->
+    <path d="M472 424 L472 346 L444 334" fill="none" stroke-width="6"/>
+    <circle cx="434" cy="330" r="16" fill="#FF6B9F"/>
+    <rect x="548" y="366" width="150" height="58" rx="12" fill="#FFFDF7"/>
+    <rect x="572" y="384" width="60" height="22" rx="6" fill="#FFD6E5"/>
+    <circle cx="664" cy="395" r="10" fill="#A3164B"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 997" width="700" height="997">
+  <g stroke="#2C1620" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Jacket Body + Peace Sign Pose -->
+    <path d="M214 504 L132 456 C106 440, 124 400, 154 414 L236 476 L464 476 C508 518, 540 622, 524 748 L468 748 L468 912 L234 912 L234 656 L192 732 C164 708, 174 606, 214 504 Z" fill="#C6F3DF"/>
+    <rect x="322" y="424" width="56" height="74" rx="22" fill="#FFE7CE"/>
+    <path d="M236 302 C230 192, 470 192, 464 302 L476 430 C476 454, 224 454, 224 430 Z" fill="#5C3B49"/>
+    <ellipse cx="350" cy="316" rx="92" ry="102" fill="#FFE7CE"/>
+    <path d="M254 294 C264 218, 438 218, 446 296 C410 264, 314 264, 254 294 Z" fill="#5C3B49"/>
+    <circle cx="314" cy="320" r="26" fill="none" stroke-width="7"/>
+    <circle cx="386" cy="320" r="26" fill="none" stroke-width="7"/>
+    <path d="M340 318 H360" fill="none" stroke-width="7"/>
+    <circle cx="314" cy="320" r="7" fill="#2C1620" stroke="none"/>
+    <circle cx="386" cy="320" r="7" fill="#2C1620" stroke="none"/>
+    <ellipse cx="292" cy="346" rx="14" ry="8" fill="#FF8BB6" stroke="none" opacity="0.7"/>
+    <ellipse cx="408" cy="346" rx="14" ry="8" fill="#FF8BB6" stroke="none" opacity="0.7"/>
+    <path d="M332 362 Q350 384 368 362" fill="none" stroke-width="7"/>
+    <!-- Peace Sign Hand -->
+    <circle cx="122" cy="404" r="30" fill="#FFE7CE"/>
+    <path d="M110 376 L96 326 M130 374 L144 326" fill="none" stroke-width="9"/>
+    <!-- Badge -->
+    <circle cx="402" cy="618" r="34" fill="#FFE58F"/>
+    <path d="M402 598 L408 614 L424 614 L411 624 L416 640 L402 630 L388 640 L393 624 L380 614 L396 614 Z" fill="#FF6B9F" stroke-width="5"/>
+    <rect x="234" y="886" width="234" height="70" rx="20" fill="#FFD6E5"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <rect width="900" height="600" fill="#FFFDF7"/>
+  <!-- Airy Graphite Pencil Hatching Guides -->
+  <g stroke="#2C1620" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M36 44 L160 16 M84 56 L210 22 M690 546 L860 500" stroke-opacity="0.16" stroke-width="3" stroke-dasharray="10 12"/>
+    <rect x="520" y="64" width="290" height="230" rx="22" stroke-opacity="0.55" stroke-width="4" stroke-dasharray="14 6"/>
+    <path d="M665 64 V294 M520 179 H810" stroke-opacity="0.45" stroke-width="3.5"/>
+    <circle cx="745" cy="122" r="24" stroke-opacity="0.55" stroke-width="3.5" stroke-dasharray="8 6"/>
+    <!-- Sketched Character Outline -->
+    <path d="M220 220 C216 140, 384 140, 380 220 L386 310 H214 Z" stroke-opacity="0.65" stroke-width="4.5" stroke-dasharray="18 5"/>
+    <ellipse cx="300" cy="232" rx="64" ry="72" stroke-opacity="0.72" stroke-width="4.5"/>
+    <path d="M236 218 C246 164, 356 164, 364 218 C338 196, 266 196, 236 218 Z" stroke-opacity="0.6" stroke-width="4"/>
+    <circle cx="274" cy="234" r="18" stroke-opacity="0.7" stroke-width="4"/>
+    <circle cx="326" cy="234" r="18" stroke-opacity="0.7" stroke-width="4"/>
+    <path d="M292 234 H308 M286 266 Q300 280 314 266" stroke-opacity="0.7" stroke-width="4"/>
+    <path d="M204 352 C204 316, 396 316, 396 352 L416 440 H184 Z" stroke-opacity="0.65" stroke-width="4.5"/>
+    <rect x="86" y="424" width="728" height="120" rx="22" stroke-opacity="0.68" stroke-width="4.5"/>
+    <path d="M472 424 L472 346 L444 334" stroke-opacity="0.7" stroke-width="4.5"/>
+    <circle cx="434" cy="330" r="16" stroke-opacity="0.7" stroke-width="4"/>
+    <rect x="548" y="366" width="150" height="58" rx="12" stroke-opacity="0.68" stroke-width="4.5"/>
+    <rect x="572" y="384" width="60" height="22" rx="6" stroke-opacity="0.55" stroke-width="3.5"/>
+    <circle cx="664" cy="395" r="10" stroke-opacity="0.65" stroke-width="3.5"/>
+  </g>
+</svg>

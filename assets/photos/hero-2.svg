@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 997" width="700" height="997">
+  <g stroke="#2C1620" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Hoodie Body -->
+    <path d="M220 502 C180 540, 160 640, 174 756 L234 756 L234 912 L468 912 L468 756 L528 756 C542 640, 520 540, 480 502 Z" fill="#FFD6E5"/>
+    <!-- Neck & Head (tilted playfully) -->
+    <rect x="322" y="424" width="56" height="74" rx="22" fill="#FFE7CE"/>
+    <path d="M236 302 C230 192, 470 192, 464 302 L476 430 C476 454, 224 454, 224 430 Z" fill="#5C3B49"/>
+    <ellipse cx="350" cy="316" rx="92" ry="102" fill="#FFE7CE"/>
+    <path d="M254 294 C264 218, 438 218, 446 296 C410 264, 314 264, 254 294 Z" fill="#5C3B49"/>
+    <circle cx="314" cy="320" r="26" fill="none" stroke-width="7"/>
+    <circle cx="386" cy="320" r="26" fill="none" stroke-width="7"/>
+    <path d="M340 318 H360" fill="none" stroke-width="7"/>
+    <circle cx="314" cy="320" r="7" fill="#2C1620" stroke="none"/>
+    <path d="M372 320 Q386 306 400 320" fill="none" stroke-width="7"/>
+    <ellipse cx="292" cy="346" rx="14" ry="8" fill="#FF8BB6" stroke="none" opacity="0.7"/>
+    <ellipse cx="408" cy="346" rx="14" ry="8" fill="#FF8BB6" stroke="none" opacity="0.7"/>
+    <path d="M332 362 Q350 384 370 360" fill="none" stroke-width="7"/>
+    <!-- Holding Sketchbook -->
+    <rect x="242" y="616" width="218" height="176" rx="20" fill="#FFFDF7"/>
+    <rect x="278" y="652" width="146" height="96" rx="14" fill="#FFE58F"/>
+    <path d="M350 676 L360 698 L384 702 L366 718 L370 740 L350 728 L330 740 L334 718 L316 702 L340 698 Z" fill="#FF6B9F" stroke-width="6"/>
+    <!-- Hands Holding Book -->
+    <circle cx="242" cy="706" r="28" fill="#FFE7CE"/>
+    <circle cx="460" cy="706" r="28" fill="#FFE7CE"/>
+    <rect x="234" y="886" width="234" height="70" rx="20" fill="#FFE58F"/>
+  </g>
+</svg>

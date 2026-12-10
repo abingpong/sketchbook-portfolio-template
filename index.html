@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Rivera — Engineering &amp; Public Speaking Portfolio</title>
+  <meta name="description" content="Hand-drawn cartoon sketchbook portfolio template built with pure HTML, CSS, and vanilla JS — Electronics &amp; IoT projects, student facilitation, and creative writing.">
+  <meta name="theme-color" content="#FFF0F5">
+
+  <!-- Open Graph & Social Share -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Alex Rivera — Sketchbook Portfolio">
+  <meta property="og:description" content="Hand-drawn pastel sketchbook portfolio template for engineering builders, speakers, and creators.">
+  <meta property="og:image" content="assets/photos/about-photo.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alex Rivera — Sketchbook Portfolio">
+  <meta name="twitter:description" content="Hand-drawn pastel sketchbook portfolio template with interactive animations and zero build dependencies.">
+  <meta name="twitter:image" content="assets/photos/about-photo.svg">
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght@400;700&amp;family=Shantell+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/cats.css">
+  <script>
+    try {
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && !sessionStorage.getItem('sketchbook_intro_seen')) {
+        document.documentElement.classList.add('intro-pending', 'intro-staging');
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="brand" aria-label="Alex home">
+        <span class="brand-paw" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="30" height="30">
+            <ellipse cx="15" cy="27" rx="5.2" ry="7" transform="rotate(-18 15 27)"/>
+            <ellipse cx="26" cy="17" rx="5.4" ry="7.4" transform="rotate(-6 26 17)"/>
+            <ellipse cx="38" cy="17" rx="5.4" ry="7.4" transform="rotate(6 38 17)"/>
+            <ellipse cx="49" cy="27" rx="5.2" ry="7" transform="rotate(18 49 27)"/>
+            <path d="M32 30c-6.8 0-14.5 8.5-15.4 15.4-.8 5.8 4.4 8.6 9.6 6.8 2.4-.8 4.1-1.6 5.8-1.6s3.4.8 5.8 1.6c5.2 1.8 10.4-1 9.6-6.8C46.5 38.5 38.8 30 32 30z"/>
+          </svg>
+        </span>
+        <span class="brand-name">Alex<span class="brand-dot" aria-hidden="true">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ================= HERO (CENTER FRAMELESS AUTO-PHOTO + LEFT & RIGHT INFO) ================= -->
+    <section class="hero parallax-section chapter-blush" id="home" aria-labelledby="hero-title">
+      <div class="container hero-triptych">
+        <!-- Left Wing: Identity & Primary CTAs -->
+        <div class="hero-left" data-parallax="-0.05">
+          <p class="status-sticker">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open for Internship &amp; Speaking
+          </p>
+          <h1 id="hero-title">
+            <span class="name-highlight">Alex Rivera</span><br>
+            Hardware &amp; Stories
+          </h1>
+          <p class="hero-role">Computer Engineering Student · Electronics &amp; IoT · Public Speaker</p>
+
+          <div class="hero-actions">
+            <a href="assets/files/sample-resume.html" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              <span>View Resume</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#projects" class="btn btn-butter">Explore Builds</a>
+          </div>
+        </div>
+
+        <!-- Center: Frameless Auto-Switching Cutout + Hero Kitty Buddy -->
+        <div class="hero-center">
+          <div class="hero-cutout" id="heroCutout">
+            <svg class="hero-aura" data-parallax="0.16" viewBox="0 0 420 460" aria-hidden="true">
+              <path d="M75 180 C45 105, 130 35, 225 48 C320 60, 385 130, 372 228 C358 326, 295 425, 195 415 C95 405, 105 255, 75 180 Z" fill="#FFD6E5" opacity="0.72"/>
+              <path d="M98 196 C78 130, 152 68, 232 82 C312 96, 354 162, 340 246 C326 330, 268 398, 186 388 C104 378, 118 262, 98 196 Z" fill="#FFE7CE" opacity="0.68"/>
+            </svg>
+            <svg class="doodle-sparkle doodle-a" data-parallax="-0.22" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+              <path d="M18 31s-10.5-6.8-13-13.2C3 12.2 6.3 7.5 11.2 7.5c2.9 0 5.2 1.6 6.8 3.8 1.6-2.2 3.9-3.8 6.8-3.8 4.9 0 8.2 4.7 6.2 10.3C28.5 24.2 18 31 18 31z" fill="#FF8BB6" stroke="#2C1620" stroke-width="2.4" stroke-linejoin="round"/>
+            </svg>
+            <svg class="doodle-sparkle doodle-b" data-parallax="-0.15" viewBox="0 0 36 36" width="28" height="28" aria-hidden="true">
+              <path d="M18 3l3.6 10.4L32 17l-10.4 3.6L18 31l-3.6-10.4L4 17l10.4-3.6z" fill="#FFE58F" stroke="#2C1620" stroke-width="2.4" stroke-linejoin="round"/>
+            </svg>
+
+            <div class="hero-portrait-stage" id="heroPortraitStage" data-parallax="0.07" data-slides="assets/photos/hero-1.svg,assets/photos/hero-2.svg,assets/photos/hero-3.svg">
+              <img
+                class="hero-slide is-active"
+                src="assets/photos/hero-1.svg"
+                alt="Illustrated portrait placeholder waving warmly"
+                width="700"
+                height="997"
+                fetchpriority="high">
+            </div>
+
+            <!-- Interactive Hero Cat Buddy (populated by js/cats.js) -->
+            <div class="hero-cat-mount" id="heroCatMount"></div>
+          </div>
+        </div>
+
+        <!-- Right Wing: Story Summary, Highlights & Direct Contact -->
+        <div class="hero-right" data-parallax="-0.05">
+          <p class="hero-wing-label">About &amp; Focus</p>
+          <p class="hero-summary">
+            A Computer Engineering student at <strong>State Institute of Technology</strong> who turns sensor circuits and code into working hardware prototypes, mentors student leaders as a <strong>workshop facilitator</strong>, and writes Teen Fiction.
+          </p>
+
+          <dl class="hero-mini-facts">
+            <div>
+              <dt>GPA</dt>
+              <dd class="tabular">3.80 / 4.00</dd>
+            </div>
+            <div>
+              <dt>Builds</dt>
+              <dd class="tabular">5 Projects</dd>
+            </div>
+            <div>
+              <dt>Studio</dt>
+              <dd>Tech Lab</dd>
+            </div>
+          </dl>
+
+          <div class="hero-right-actions">
+            <a href="#contact" class="btn btn-cream">Let's Connect</a>
+            <button type="button" class="btn btn-cream copy-email-btn" data-email="hello@example.com">
+              <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <rect x="9" y="9" width="11" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+              <span class="copy-label">Copy Email</span>
+            </button>
+          </div>
+          <p class="copy-feedback" id="heroCopyStatus" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span>Scroll to explore</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+          <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- ================= ABOUT (OPEN EDITORIAL SPREAD) ================= -->
+    <section class="section parallax-section chapter-cream" id="about" aria-labelledby="about-title">
+      <div class="section-parallax-bg" aria-hidden="true">
+        <svg class="parallax-doodle pd-top-left" data-parallax="-0.22" viewBox="0 0 48 48" width="42" height="42">
+          <path d="M24 6l4.6 13.4L42 24l-13.4 4.6L24 42l-4.6-13.4L6 24l13.4-4.6z" fill="#FFD6E5" stroke="#2C1620" stroke-width="2.4" stroke-linejoin="round"/>
+        </svg>
+        <svg class="parallax-doodle pd-bottom-right" data-parallax="0.18" viewBox="0 0 96 40" width="88" height="36">
+          <path d="M6 22 Q20 6, 34 22 T62 22 T90 22" fill="none" stroke="#FF8BB6" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 7"/>
+        </svg>
+      </div>
+      <div class="container about-grid">
+        <figure class="editorial-photo" id="aboutPhotoFigure" data-parallax="0.09" title="Click to replay hand-drawn sketch">
+          <span class="washi-tape tape-center" aria-hidden="true"></span>
+          <img
+            src="assets/photos/about-photo.svg"
+            alt="Placeholder illustration of a maker and speaker at a studio desk"
+            width="900"
+            height="600"
+            loading="lazy">
+          <figcaption>Workshop &amp; studio placeholder · <span class="sketch-replay-hint">click to sketch</span></figcaption>
+        </figure>
+
+        <div class="about-content" data-parallax="-0.04">
+          <h2 id="about-title" class="marker-title">Bridging Technology and People</h2>
+          <p>
+            I am a <strong>Computer Engineering student</strong> with hands-on laboratory experience in
+            analog electronics, digital logic, and the Internet of Things. I enjoy turning schematics
+            and embedded code into dependable working prototypes—from sensor stations to line-follower robots.
+          </p>
+          <p>
+            Outside the lab, I strengthen communication and leadership skills as a
+            <strong>Student Leadership Facilitator</strong>, creative media team member, and
+            event division organizer for campus engineering programs.
+          </p>
+          <blockquote class="sketch-quote">
+            "Technology works best when it stays warm, useful, and easy to share with others."
+          </blockquote>
+
+          <dl class="open-fact-bar">
+            <div>
+              <dt>Current GPA</dt>
+              <dd class="tabular" data-count-target="3.80" data-count-decimals="2" data-count-suffix=" / 4.00">3.80 / 4.00</dd>
+            </div>
+            <div>
+              <dt>Department</dt>
+              <dd>Computer Eng.</dd>
+            </div>
+            <div>
+              <dt>Leadership</dt>
+              <dd>Facilitator</dd>
+            </div>
+            <div>
+              <dt>Portfolio</dt>
+              <dd class="tabular" data-count-target="5" data-count-decimals="0" data-count-suffix=" Real Builds">5 Real Builds</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS (OPEN 2-COL STICKER BOARD) ================= -->
+    <section class="section parallax-section chapter-blush" id="skills" aria-labelledby="skills-title">
+      <div class="section-parallax-bg" aria-hidden="true">
+        <svg class="parallax-doodle pd-top-right" data-parallax="-0.2" viewBox="0 0 64 64" width="52" height="52">
+          <path d="M32 54s-17-11-21-21.5C8 23.5 13.5 16 21 16c4.5 0 8.2 2.5 11 6 2.8-3.5 6.5-6 11-6 7.5 0 13 7.5 10 16.5C49 43 32 54 32 54z" fill="#FFE58F" stroke="#2C1620" stroke-width="2.5" stroke-linejoin="round"/>
+        </svg>
+        <svg class="parallax-doodle pd-bottom-left" data-parallax="0.18" viewBox="0 0 72 48" width="66" height="44">
+          <path d="M12 24c0-10 12-16 20-8s14 14 28 8" fill="none" stroke="#FF6B9F" stroke-width="3.5" stroke-linecap="round"/>
+          <circle cx="58" cy="22" r="5" fill="#C6F3DF" stroke="#2C1620" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="container skills-editorial">
+        <div class="skills-intro">
+          <h2 id="skills-title" class="marker-title">Skills &amp; Sticker Sheet</h2>
+          <p>Hardware, digital logic, code, and stage communication tools I reach for every day.</p>
+        </div>
+
+        <div class="sticker-rows" data-parallax="0.05">
+          <section class="sticker-row" aria-labelledby="skill-prog">
+            <h3 id="skill-prog" class="doodle-heading">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                <path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Programming &amp; Digital Logic</span>
+            </h3>
+            <ul class="sticker-cloud">
+              <li class="sticker sticker-cream"><img src="assets/icons/python.svg" alt="" width="20" height="20"><span>Python</span></li>
+              <li class="sticker sticker-pink"><img src="assets/icons/c.svg" alt="" width="20" height="20"><img src="assets/icons/cplusplus.svg" alt="" width="20" height="20"><span>C &amp; C++</span></li>
+              <li class="sticker sticker-butter"><img src="assets/icons/javascript.svg" alt="" width="20" height="20"><span>JavaScript</span></li>
+              <li class="sticker sticker-cream"><img src="assets/icons/html5.svg" alt="" width="20" height="20"><img src="assets/icons/css3.svg" alt="" width="20" height="20"><span>HTML &amp; CSS</span></li>
+              <li class="sticker sticker-mint">
+                <img src="assets/icons/xilinx.svg" alt="" width="20" height="20">
+                <span>VHDL &amp; Xilinx ISE</span>
+              </li>
+              <li class="sticker sticker-pink">
+                <img src="assets/icons/arduino.svg" alt="" width="20" height="20">
+                <span>Arduino &amp; Deeds</span>
+              </li>
+              <li class="sticker sticker-butter">
+                <img src="assets/icons/vscode.svg" alt="" width="20" height="20">
+                <span>Visual Studio Code</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="sticker-row" aria-labelledby="skill-hw">
+            <h3 id="skill-hw" class="doodle-heading">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.4"/>
+                <path d="M6 12h3l2-4 3 8 2-4h2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Electronics, IoT &amp; Networking</span>
+            </h3>
+            <ul class="sticker-cloud">
+              <li class="sticker sticker-mint">
+                <img src="assets/icons/proteus.svg" alt="" width="20" height="20">
+                <span>Proteus 8 Professional</span>
+              </li>
+              <li class="sticker sticker-pink">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="6" y="3" width="12" height="11" rx="2" fill="#FFFDF7" stroke="currentColor" stroke-width="2"/><path d="M9 14v7M12 14v7M15 14v7M9 7h6M9 10h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <span>LM35 &amp; DHT11 Sensors</span>
+              </li>
+              <li class="sticker sticker-butter">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="5" y="6" width="14" height="11" rx="2" fill="#FFFDF7" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="18.5" r="2" fill="#A3164B" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="18.5" r="2" fill="#A3164B" stroke="currentColor" stroke-width="1.5"/><path d="M9 11h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <span>Analog Robotics &amp; PSU</span>
+              </li>
+              <li class="sticker sticker-cream">
+                <img src="assets/icons/cisco.svg" alt="" width="20" height="20">
+                <span>Cisco Packet Tracer</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="sticker-row" aria-labelledby="skill-soft">
+            <h3 id="skill-soft" class="doodle-heading">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                <rect x="9" y="3" width="6" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/>
+                <path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+              <span>Speaking, Leadership &amp; Writing</span>
+            </h3>
+            <ul class="sticker-cloud">
+              <li class="sticker sticker-pink">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="9" y="3" width="6" height="10" rx="3" fill="#FFFDF7" stroke="currentColor" stroke-width="2"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4M9 21h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <span>Public Speaking &amp; MC</span>
+              </li>
+              <li class="sticker sticker-butter">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="9" cy="8" r="3" fill="#FFFDF7" stroke="currentColor" stroke-width="2"/><path d="M3.5 19.5v-1a4.5 4.5 0 0 1 9 0v1M16.5 9a2.5 2.5 0 1 1 0 5M16.5 14.5a4 4 0 0 1 4 4v1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <span>Workshop Facilitation</span>
+              </li>
+              <li class="sticker sticker-mint">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="2.5" fill="#FFFDF7" stroke="currentColor" stroke-width="2"/><path d="M8 3v4M16 3v4M3 10h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <span>Event Production</span>
+              </li>
+              <li class="sticker sticker-cream">
+                <img src="assets/icons/wattpad.svg" alt="" width="20" height="20">
+                <span>Creative Writing (Wattpad)</span>
+              </li>
+              <li class="sticker sticker-pink">
+                <img src="assets/icons/microsoft-office.svg" alt="" width="20" height="20">
+                <span>Microsoft Office</span>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS (COMPACT INTERACTIVE SWITCHER) ================= -->
+    <section class="section parallax-section chapter-cream" id="projects" aria-labelledby="projects-title">
+      <div class="section-parallax-bg" aria-hidden="true">
+        <svg class="parallax-doodle pd-top-right" data-parallax="-0.22" viewBox="0 0 64 64" width="54" height="54">
+          <circle cx="32" cy="32" r="18" fill="#C6F3DF" stroke="#2C1620" stroke-width="2.5" stroke-dasharray="6 5"/>
+        </svg>
+        <svg class="parallax-doodle pd-mid-left" data-parallax="0.2" viewBox="0 0 64 64" width="48" height="48">
+          <path d="M32 8l6 17 17 6-17 6-6 17-6-17-17-6 17-6z" fill="#FFE58F" stroke="#2C1620" stroke-width="2.4" stroke-linejoin="round"/>
+        </svg>
+        <svg class="parallax-doodle pd-bottom-right" data-parallax="-0.16" viewBox="0 0 88 36" width="80" height="32">
+          <path d="M6 18 Q22 4, 38 18 T70 18 T84 12" fill="none" stroke="#FF8BB6" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="container">
+        <div class="projects-header">
+          <div>
+            <h2 id="projects-title" class="marker-title">Projects &amp; Creative Works</h2>
+            <p>Select a build to inspect its schematic &amp; stack, or open the full archive page for all 5 case studies.</p>
+          </div>
+          <a href="projects.html" class="btn btn-primary">
+            <span>All 5 Projects &amp; Details</span>
+            <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="project-switcher">
+          <div class="project-index" role="tablist" aria-label="Featured projects list">
+            <button type="button" class="project-tab is-active" id="tab-line-tracer" data-project="line-tracer" role="tab" aria-selected="true" aria-controls="projectSpotlight">
+              <span class="tab-num tabular">01</span>
+              <span class="tab-copy">
+                <strong>Analog Line Tracer Robot</strong>
+                <small>Hardware &amp; Robotics · Comparator PCB</small>
+              </span>
+            </button>
+            <button type="button" class="project-tab" id="tab-lm35" data-project="lm35" role="tab" aria-selected="false" aria-controls="projectSpotlight" tabindex="-1">
+              <span class="tab-num tabular">02</span>
+              <span class="tab-copy">
+                <strong>Room Temperature Detection (LM35)</strong>
+                <small>IoT &amp; Sensors · Analog ADC</small>
+              </span>
+            </button>
+            <button type="button" class="project-tab" id="tab-dht11" data-project="dht11" role="tab" aria-selected="false" aria-controls="projectSpotlight" tabindex="-1">
+              <span class="tab-num tabular">03</span>
+              <span class="tab-copy">
+                <strong>Air Humidity Detection (DHT11)</strong>
+                <small>IoT &amp; Sensors · Digital Telemetry</small>
+              </span>
+            </button>
+            <button type="button" class="project-tab" id="tab-psu" data-project="psu" role="tab" aria-selected="false" aria-controls="projectSpotlight" tabindex="-1">
+              <span class="tab-num tabular">04</span>
+              <span class="tab-copy">
+                <strong>DC Power Supply Design &amp; Assembly</strong>
+                <small>Power Electronics · Proteus &amp; Bench PSU</small>
+              </span>
+            </button>
+            <button type="button" class="project-tab" id="tab-novel" data-project="novel" role="tab" aria-selected="false" aria-controls="projectSpotlight" tabindex="-1">
+              <span class="tab-num tabular">05</span>
+              <span class="tab-copy">
+                <strong>Digital Novel — Teen Fiction</strong>
+                <small>Creative Writing · Serialized Story</small>
+              </span>
+            </button>
+          </div>
+
+          <article class="project-spotlight" id="projectSpotlight" role="tabpanel" aria-labelledby="tab-line-tracer" aria-live="polite" data-parallax="0.04">
+            <div class="spotlight-blueprint art-pink" id="spotlightArt" aria-hidden="true">
+              <svg viewBox="0 0 320 170" width="320" height="170">
+                <path d="M18 142 C72 118, 128 152, 186 128 C236 108, 272 138, 304 126" fill="none" stroke="#A3164B" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+                <rect x="74" y="42" width="16" height="58" rx="4" fill="#FFE58F" stroke="#2C1620" stroke-width="2.6"/>
+                <rect x="230" y="42" width="16" height="58" rx="4" fill="#FFE58F" stroke="#2C1620" stroke-width="2.6"/>
+                <rect x="94" y="34" width="132" height="78" rx="14" fill="#FFFDF7" stroke="#2C1620" stroke-width="3"/>
+                <rect x="134" y="54" width="52" height="30" rx="4" fill="#FFD6E5" stroke="#2C1620" stroke-width="2.2"/>
+                <path d="M126 62h8m-8 8h8m-8 8h8M186 62h8m-8 8h8m-8 8h8" stroke="#2C1620" stroke-width="2.2" stroke-linecap="round"/>
+                <text x="160" y="73" text-anchor="middle" font-family="Balsamiq Sans, sans-serif" font-size="11" font-weight="700" fill="#2C1620">LM393</text>
+                <path d="M104 98h112" stroke="#2C1620" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="118" cy="108" r="5" fill="#A3164B" stroke="#2C1620" stroke-width="1.8"/>
+                <circle cx="146" cy="108" r="5" fill="#A3164B" stroke="#2C1620" stroke-width="1.8"/>
+                <circle cx="174" cy="108" r="5" fill="#A3164B" stroke="#2C1620" stroke-width="1.8"/>
+                <circle cx="202" cy="108" r="5" fill="#A3164B" stroke="#2C1620" stroke-width="1.8"/>
+                <path d="M142 34v-8m36 8v-8" stroke="#2C1620" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="project-info">
+              <div class="project-meta" id="spotlightMeta">
+                <span class="tag tag-pink">Course Project</span>
+                <span class="tag tag-butter">Hardware &amp; Robotics</span>
+              </div>
+              <h3 id="spotlightTitle">Analog Line Tracer Robot</h3>
+              <p id="spotlightDesc">Designed, soldered, and calibrated an autonomous analog line-following robot using photodiode/IR sensor pairs and comparator logic without a microcontroller.</p>
+              <div class="stack-row" id="spotlightStack">
+                <span>Analog Circuit</span>
+                <span>Comparator</span>
+                <span>Sensor Array</span>
+                <span>DC Motors</span>
+              </div>
+              <div class="spotlight-actions">
+                <a href="projects.html#project-line-tracer" id="spotlightLink" class="btn btn-butter">
+                  <span>View Full Case Study</span>
+                  <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                    <path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= JOURNEY (SCROLL-UNROLLING ROPE TIMELINE) ================= -->
+    <section class="section parallax-section chapter-rose" id="journey" aria-labelledby="journey-title">
+      <div class="section-parallax-bg" aria-hidden="true">
+        <svg class="parallax-doodle pd-top-left" data-parallax="-0.2" viewBox="0 0 64 64" width="54" height="54">
+          <path d="M18 14v36M18 22h28l-6 9 6 9H18" fill="#FFE58F" stroke="#2C1620" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+        </svg>
+        <svg class="parallax-doodle pd-bottom-right" data-parallax="0.18" viewBox="0 0 64 64" width="52" height="52">
+          <path d="M32 54s-17-11-21-21.5C8 23.5 13.5 16 21 16c4.5 0 8.2 2.5 11 6 2.8-3.5 6.5-6 11-6 7.5 0 13 7.5 10 16.5C49 43 32 54 32 54z" fill="#FFFDF7" stroke="#2C1620" stroke-width="2.5" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="container">
+        <div class="section-head">
+          <h2 id="journey-title" class="marker-title">Experience, Education &amp; Training</h2>
+          <p>Academic milestones, campus leadership, and practical laboratory experience.</p>
+        </div>
+
+        <div class="journey-grid">
+          <div class="journey-col" data-parallax="0.05">
+            <h3 class="col-title">Experience &amp; Committees</h3>
+            <ol class="ink-timeline" id="journeyTimeline">
+              <div class="journey-rope-track" aria-hidden="true">
+                <svg class="journey-rope-svg" viewBox="0 0 36 1000" preserveAspectRatio="none">
+                  <path d="M18 10 C8 90, 28 170, 18 250 C8 330, 28 410, 18 490 C8 570, 28 650, 18 730 C8 810, 28 900, 18 990" fill="none" stroke="rgba(44, 22, 32, 0.16)" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round"/>
+                  <path id="journeyRopePath" d="M18 10 C8 90, 28 170, 18 250 C8 330, 28 410, 18 490 C8 570, 28 650, 18 730 C8 810, 28 900, 18 990" fill="none" stroke="#2C1620" stroke-width="4.2" stroke-linecap="round"/>
+                </svg>
+                <span class="journey-rope-tip" id="journeyRopeTip"></span>
+              </div>
+              <li class="ink-entry">
+                <p class="time tabular">Sep – Oct 2026</p>
+                <h4>Leadership Training Facilitator</h4>
+                <p class="org">Student Executive Board · Mentorship Program</p>
+                <p>Guided incoming freshmen through structured teamwork, leadership communication, and public speaking workshops.</p>
+              </li>
+              <li class="ink-entry">
+                <p class="time tabular">2026 – Present</p>
+                <h4>Creative Media — Production Division</h4>
+                <p class="org">Campus Creative &amp; Media Club</p>
+                <p>Collaborating within the production team to plan, script, and deliver student creative media initiatives.</p>
+              </li>
+              <li class="ink-entry">
+                <p class="time tabular">Jul – Oct 2026</p>
+                <h4>Event Division Committee</h4>
+                <p class="org">Engineering Department Programs</p>
+                <ul class="bullet-list">
+                  <li>Annual Final Project Competition (Jul 2026)</li>
+                  <li>Department Sports &amp; Robotics CUP (Aug – Sep 2026)</li>
+                  <li>Engineering Welcoming Night (Oct 2026)</li>
+                  <li>Campus Graduation Celebration (Oct&nbsp;2026)</li>
+                </ul>
+              </li>
+              <li class="ink-entry">
+                <p class="time tabular">Jul – Dec 2024</p>
+                <h4>Applied Data Science Lab Assistant</h4>
+                <p class="org">Technical Internship · Computing Laboratory</p>
+                <ul class="bullet-list">
+                  <li>Assisted instructors and students during laboratory practicum&nbsp;sessions</li>
+                  <li>Coordinated lab schedules and technical equipment readiness</li>
+                  <li>Maintained lab workstations, sensors, and software environments</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+
+          <div class="journey-col" data-parallax="-0.05">
+            <h3 class="col-title">Education</h3>
+            <div class="edu-list">
+              <article class="edu-item">
+                <p class="time tabular">2025 – Present</p>
+                <h4>State Institute of Technology</h4>
+                <p class="org">Department of Computer Engineering · <strong class="gpa-sticker tabular">GPA 3.80 / 4.00</strong></p>
+                <p>Focusing on electronics, IoT systems, digital design, programming, and active campus leadership.</p>
+              </article>
+              <article class="edu-item">
+                <p class="time tabular">2022 – 2025</p>
+                <h4>Technical Vocational High School</h4>
+                <p class="org">Computer and Network Engineering</p>
+                <p>Built a practical foundation in computer networking, hardware troubleshooting, and lab administration.</p>
+              </article>
+            </div>
+
+            <h3 class="col-title col-title-spaced">Competition &amp; Leadership Training</h3>
+            <ul class="ruled-pad">
+              <li>
+                <div>
+                  <h4>National IoT &amp; Innovation Challenge 2026</h4>
+                  <p>Participant · National Engineering Track</p>
+                </div>
+                <span class="time tabular">May 2026</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Facilitator Mentor Certification 2026</h4>
+                  <p>Student Leadership Coordinating Board</p>
+                </div>
+                <span class="time tabular">Jul 2026</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Engineering Orientation Committee 2026</h4>
+                  <p>Computer Engineering Student Association</p>
+                </div>
+                <span class="time tabular">May 2026</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Intermediate Leadership Training 2026</h4>
+                  <p>Student Executive Board</p>
+                </div>
+                <span class="time tabular">May 2026</span>
+              </li>
+              <li>
+                <div>
+                  <h4>Pre-Basic Leadership Training 2025</h4>
+                  <p>Student Executive Board</p>
+                </div>
+                <span class="time tabular">Oct 2025</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATES (UNBOXED PINNED FRAMES) ================= -->
+    <section class="section parallax-section chapter-cream" id="certificates" aria-labelledby="certs-title">
+      <div class="section-parallax-bg" aria-hidden="true">
+        <svg class="parallax-doodle pd-top-right" data-parallax="-0.2" viewBox="0 0 64 64" width="52" height="52">
+          <path d="M32 8l6.8 14 15.2 2.2-11 10.7 2.6 15.1L32 42.8 18.4 50l2.6-15.1-11-10.7L25.2 22z" fill="#FFE58F" stroke="#2C1620" stroke-width="2.5" stroke-linejoin="round"/>
+        </svg>
+        <svg class="parallax-doodle pd-bottom-left" data-parallax="0.18" viewBox="0 0 80 38" width="74" height="34">
+          <path d="M6 20 Q20 6, 34 20 T62 20 T76 14" fill="none" stroke="#FF6B9F" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="6 6"/>
+        </svg>
+      </div>
+      <div class="container">
+        <div class="section-head">
+          <h2 id="certs-title" class="marker-title">Certificates &amp; Recognition</h2>
+          <p>Sample placeholder credentials ready to swap with your own PNG or PDF certificates.</p>
+        </div>
+
+        <div class="certs-grid">
+          <article class="cert-pin" data-parallax="0.06">
+            <div class="cert-thumb">
+              <span class="washi-tape tape-center" aria-hidden="true"></span>
+              <img src="assets/certificates/cert-1.svg" alt="Sample certificate placeholder 1" width="720" height="510">
+            </div>
+            <div class="cert-meta">
+              <span class="time tabular">Aug – Sep 2026</span>
+              <span class="format-badge">SVG</span>
+            </div>
+            <h3>Robotics Expo Event Committee</h3>
+            <p>Event Division · Engineering Dept.</p>
+            <div class="cert-actions">
+              <button
+                type="button"
+                class="btn btn-butter cert-preview-btn"
+                data-preview="assets/certificates/cert-1.svg"
+                data-file="assets/certificates/cert-1.svg"
+                data-title="Robotics Expo Event Committee"
+                data-subtitle="Event Division · Engineering Dept. · Aug – Sep 2026"
+                data-format="SVG">
+                Preview
+              </button>
+              <a class="cert-external" href="assets/certificates/cert-1.svg" target="_blank" rel="noopener noreferrer">Open file</a>
+            </div>
+          </article>
+
+          <article class="cert-pin" data-parallax="-0.06">
+            <div class="cert-thumb">
+              <span class="washi-tape tape-center" aria-hidden="true"></span>
+              <img src="assets/certificates/cert-2.svg" alt="Sample certificate placeholder 2" width="720" height="510">
+            </div>
+            <div class="cert-meta">
+              <span class="time tabular">Jul 2026</span>
+              <span class="format-badge">SVG</span>
+            </div>
+            <h3>Annual Tech Competition Committee</h3>
+            <p>Event Coordinator · Student Union</p>
+            <div class="cert-actions">
+              <button
+                type="button"
+                class="btn btn-butter cert-preview-btn"
+                data-preview="assets/certificates/cert-2.svg"
+                data-file="assets/certificates/cert-2.svg"
+                data-title="Annual Tech Competition Committee"
+                data-subtitle="Event Coordinator · Student Union · Jul 2026"
+                data-format="SVG">
+                Preview
+              </button>
+              <a class="cert-external" href="assets/certificates/cert-2.svg" target="_blank" rel="noopener noreferrer">Open file</a>
+            </div>
+          </article>
+
+          <article class="cert-pin" data-parallax="0.06">
+            <div class="cert-thumb">
+              <span class="washi-tape tape-center" aria-hidden="true"></span>
+              <img src="assets/certificates/cert-3.svg" alt="Sample certificate placeholder 3" width="720" height="510">
+            </div>
+            <div class="cert-meta">
+              <span class="time tabular">May 2026</span>
+              <span class="format-badge">SVG</span>
+            </div>
+            <h3>Embedded IoT Hackathon 2026</h3>
+            <p>Participant · Hardware &amp; Sensor Track</p>
+            <div class="cert-actions">
+              <button
+                type="button"
+                class="btn btn-butter cert-preview-btn"
+                data-preview="assets/certificates/cert-3.svg"
+                data-file="assets/certificates/cert-3.svg"
+                data-title="Embedded IoT Hackathon 2026"
+                data-subtitle="Participant · Hardware &amp; Sensor Track · May 2026"
+                data-format="SVG">
+                Preview
+              </button>
+              <a class="cert-external" href="assets/certificates/cert-3.svg" target="_blank" rel="noopener noreferrer">Open file</a>
+            </div>
+          </article>
+
+          <article class="cert-pin" data-parallax="-0.06">
+            <div class="cert-thumb">
+              <span class="washi-tape tape-center" aria-hidden="true"></span>
+              <img src="assets/certificates/cert-4.svg" alt="Sample certificate placeholder 4" width="720" height="510">
+            </div>
+            <div class="cert-meta">
+              <span class="time tabular">Sep – Oct 2025</span>
+              <span class="format-badge">SVG</span>
+            </div>
+            <h3>Leadership &amp; Public Speaking Mentor</h3>
+            <p>Certified Facilitator · Student Board</p>
+            <div class="cert-actions">
+              <button
+                type="button"
+                class="btn btn-butter cert-preview-btn"
+                data-preview="assets/certificates/cert-4.svg"
+                data-file="assets/certificates/cert-4.svg"
+                data-title="Leadership &amp; Public Speaking Mentor"
+                data-subtitle="Certified Facilitator · Student Board · Sep – Oct 2025"
+                data-format="SVG">
+                Preview
+              </button>
+              <a class="cert-external" href="assets/certificates/cert-4.svg" target="_blank" rel="noopener noreferrer">Open file</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OPEN ASYMMETRIC CONTACT SIGN-OFF ================= -->
+    <section class="section parallax-section parallax-section-compact chapter-blush" id="contact" aria-labelledby="contact-title">
+      <div class="section-parallax-bg" aria-hidden="true">
+        <svg class="parallax-doodle pd-top-left" data-parallax="-0.18" viewBox="0 0 64 64" width="48" height="48">
+          <path d="M12 22h40v24H12z" fill="#FFFDF7" stroke="#2C1620" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M12 22l20 14 20-14" fill="none" stroke="#FF6B9F" stroke-width="2.5" stroke-linejoin="round"/>
+        </svg>
+        <svg class="parallax-doodle pd-bottom-right" data-parallax="0.16" viewBox="0 0 64 64" width="46" height="46">
+          <path d="M32 8l6 17 17 6-17 6-6 17-6-17-17-6 17-6z" fill="#C6F3DF" stroke="#2C1620" stroke-width="2.4" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="container contact-spread">
+        <div class="contact-left">
+          <div class="postcard-stamp-inline" data-parallax="0.12" aria-hidden="true">
+            <svg viewBox="0 0 64 72" width="58" height="66">
+              <rect x="3" y="3" width="58" height="66" rx="8" fill="#FFFDF7" stroke="#2C1620" stroke-width="3" stroke-dasharray="4 3"/>
+              <ellipse cx="19" cy="31" rx="4.5" ry="6" fill="#FF8BB6" stroke="#2C1620" stroke-width="2"/>
+              <ellipse cx="28" cy="22" rx="4.6" ry="6.2" fill="#FF8BB6" stroke="#2C1620" stroke-width="2"/>
+              <ellipse cx="38" cy="22" rx="4.6" ry="6.2" fill="#FF8BB6" stroke="#2C1620" stroke-width="2"/>
+              <ellipse cx="47" cy="31" rx="4.5" ry="6" fill="#FF8BB6" stroke="#2C1620" stroke-width="2"/>
+              <path d="M33 34c-5.5 0-12 6.8-12.7 12.4-.6 4.6 3.6 7 8 5.5 1.8-.6 3.2-1.2 4.7-1.2s2.9.6 4.7 1.2c4.4 1.5 8.6-.9 8-5.5C45 40.8 38.5 34 33 34z" fill="#FF8BB6" stroke="#2C1620" stroke-width="2"/>
+            </svg>
+          </div>
+          <div>
+            <h2 id="contact-title" class="marker-title">Let's Connect!</h2>
+            <p class="contact-lead">
+              Open for Computer Engineering &amp; IoT internships, project collaborations,
+              and public speaking / MC / student facilitation invitations.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <p class="contact-email-line">Direct email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+          <div class="contact-actions">
+            <a href="mailto:hello@example.com" class="btn btn-primary">
+              <span>Send Email</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-butter copy-email-btn" data-email="hello@example.com">
+              <span class="copy-label">Copy Email</span>
+            </button>
+            <a href="assets/files/sample-resume.html" class="btn btn-cream" target="_blank" rel="noopener noreferrer">View Resume</a>
+          </div>
+          <p class="copy-feedback" id="contactCopyStatus" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FULL-WIDTH CAT SIDEWALK & FOOTER ================= -->
+  <footer class="footer parallax-footer">
+    <h2 class="sr-only">Cat Sidewalk and Footer Information</h2>
+    <section class="cat-sanctuary" id="catSanctuary" aria-label="Interactive cat sidewalk">
+      <div class="container sanctuary-bar">
+        <div class="sanctuary-intro">
+          <h3 class="sanctuary-title">Sketchbook Cat Sidewalk</h3>
+          <p class="sanctuary-hint">Click a kitty to say hi, press &amp; hold to pet, or click anywhere on the path to drop a treat!</p>
+        </div>
+        <button type="button" class="btn btn-butter treat-btn" id="dropTreatBtn">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M4 13c3.5-4.5 9-4.5 12.5 0-3.5 4.5-9 4.5-12.5 0z" fill="#FF8BB6" stroke="#2C1620" stroke-width="1.8"/>
+            <path d="M16.5 13l4-3.2v6.4z" fill="#B81D56" stroke="#2C1620" stroke-width="1.8" stroke-linejoin="round"/>
+            <circle cx="8" cy="12.5" r="1.2" fill="#2C1620"/>
+          </svg>
+          <span>Drop Treat</span>
+        </button>
+      </div>
+
+      <!-- Full-bleed edge-to-edge sidewalk (outside .container so cats roam 0% to 100% width) -->
+      <div class="cat-promenade" id="catPromenade">
+        <div class="promenade-scenery" aria-hidden="true"></div>
+        <div class="promenade-meadow" aria-hidden="true"></div>
+        <div class="promenade-treats" id="treatLayer" aria-hidden="true"></div>
+        <div class="promenade-cats" id="promenadeCats"></div>
+      </div>
+      <p class="sr-only" id="catLiveStatus" aria-live="polite"></p>
+    </section>
+
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="brand footer-brand" aria-label="Back to top">
+          <span class="brand-paw" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="30" height="30">
+              <ellipse cx="15" cy="27" rx="5.2" ry="7" transform="rotate(-18 15 27)"/>
+              <ellipse cx="26" cy="17" rx="5.4" ry="7.4" transform="rotate(-6 26 17)"/>
+              <ellipse cx="38" cy="17" rx="5.4" ry="7.4" transform="rotate(6 38 17)"/>
+              <ellipse cx="49" cy="27" rx="5.2" ry="7" transform="rotate(18 49 27)"/>
+              <path d="M32 30c-6.8 0-14.5 8.5-15.4 15.4-.8 5.8 4.4 8.6 9.6 6.8 2.4-.8 4.1-1.6 5.8-1.6s3.4.8 5.8 1.6c5.2 1.8 10.4-1 9.6-6.8C46.5 38.5 38.8 30 32 30z"/>
+            </svg>
+          </span>
+          <span class="brand-name">Alex<span class="brand-dot" aria-hidden="true">.</span></span>
+        </a>
+        <p class="footer-note">Open-source Pastel Sketchbook Portfolio Template. Built with pure HTML, CSS &amp; vanilla JS.</p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects Preview</a></li>
+          <li><a href="projects.html">All Projects Page</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a href="#certificates">Certificates</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Contact</h3>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><a href="assets/files/sample-resume.html" target="_blank" rel="noopener noreferrer">Sample Resume</a></li>
+          <li><span class="footer-loc">Engineering Studio, Campus City</span></li>
+          <li><button type="button" class="footer-replay-btn" id="replayIntroBtn">Replay Intro</button></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="container copyright">
+      © <span id="year">2026</span> Sketchbook Portfolio Template · Open Source (MIT).
+    </p>
+  </footer>
+
+  <!-- ================= CERTIFICATE LIGHTBOX DIALOG ================= -->
+  <dialog class="cert-dialog" id="certDialog" aria-labelledby="certDialogTitle">
+    <div class="cert-dialog-head">
+      <div>
+        <h2 id="certDialogTitle">Certificate Preview</h2>
+        <p id="certDialogSubtitle"></p>
+      </div>
+      <button type="button" class="dialog-close" id="certDialogClose" aria-label="Close certificate preview">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+    <div class="cert-dialog-media" id="certDialogMedia"></div>
+    <div class="cert-dialog-foot">
+      <a id="certDialogExternal" href="assets/files/sample-resume.html" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Open Original File</a>
+      <button type="button" class="btn btn-cream" id="certDialogCloseBtn">Close</button>
+    </div>
+  </dialog>
+
+  <script src="js/intro.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/cats.js" defer></script>
+</body>
+</html>
