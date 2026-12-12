@@ -1,22 +1,23 @@
-# Pastel Sketchbook Portfolio Template
+# Meyco Portfolio (Public Sanitized Version)
 
-An open-source, zero-build personal portfolio template in a **Cartoon Pink / Hand-Drawn Sketchbook Pastel** aesthetic — built with pure **HTML, CSS, and vanilla JavaScript** (`@abingpong`).
+[English](#english) · [Bahasa Indonesia](#bahasa-indonesia)
 
-> **Note:** Originally crafted as a custom personal website and open-sourced strictly as reusable template code with sample SVG placeholders (all personal photos, CVs, and real records omitted).
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fabingpong%2Fmeycoportofolio&project-name=meycoportofolio&repository-name=meycoportofolio)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fabingpong%2Fsketchbook-portfolio-template&project-name=sketchbook-portfolio&repository-name=sketchbook-portfolio)
-
----
-
-## Overview
-
-This template is designed for students, makers, engineers, or creatives who want a tactile sketchbook-inspired portfolio without any bundler, framework, or `npm install` overhead. Every interactive section runs directly in the browser using semantic HTML, CSS variables, and lightweight vanilla JavaScript.
+> **Privacy & Sanitization Notice / Catatan Privasi:**  
+> This is the **public sanitized code-only version** of the pastel sketchbook portfolio. All private personal photos, real certificates, CV PDFs, and personal details have been removed from both the files and Git history, replaced with safe SVG placeholders (`assets/photos/*.svg`, `assets/certificates/*.svg`, `assets/files/sample-resume.html`). `.gitignore` also blocks private `.webp`/`.png`/`.jpg`/`.pdf` media files from being pushed accidentally.
 
 ---
 
-## Key Features
+## English
 
-- **4-Leaf Sketchbook Intro (`js/intro.js`):** Smooth book-cover stamp and multi-page cascade into the live hero (plays once per session, dismissible via click or keyboard, plus *Replay Intro* in the footer).
+### Overview
+
+A zero-build personal portfolio website crafted in a **Cartoon Pink / Hand-Drawn Sketchbook Pastel** aesthetic — built with pure **HTML, CSS, and vanilla JavaScript** (`@abingpong`). Designed so anyone can run it locally or deploy it to Vercel without bundlers or `npm install`.
+
+### Key Features
+
+- **4-Leaf Sketchbook Intro (`js/intro.js`):** Book-cover stamp and multi-page cascade into the live hero (plays once per session, dismissible via click or keyboard, plus *Replay Intro* in the footer).
 - **Frameless Auto-Switching Hero Triptych:** Centered portrait stack with gentle cross-dissolve flanked by summary and highlight columns.
 - **Right-Side Sketchbook Index Navbar:** Vertical floating bookmark dock with washi-tape accent, pastel active indicators, and responsive mobile drawer.
 - **Pencil Sketch Wipe & Typewriter (`#about`):** Diagonal `clip-path` pencil sketch reveal that dissolves into the final portrait (click to replay), paired with a zero-CLS typewriter quote and numeric count-up.
@@ -25,9 +26,7 @@ This template is designed for students, makers, engineers, or creatives who want
 - **Pinned Certificate Frames & `<dialog>` Lightbox (`#certificates`):** Native modal preview with keyboard and backdrop close support.
 - **Full-Width Interactive Cat Sidewalk (`js/cats.js`, `css/cats.css`):** Edge-to-edge sidewalk with 5 interactive cartoon cats (click to greet, press & hold to pet, or click anywhere on the path to drop treats).
 
----
-
-## Project Structure
+### Project Structure
 
 ```text
 ├── index.html                  # Main landing page & interactive portfolio sections
@@ -41,8 +40,8 @@ This template is designed for students, makers, engineers, or creatives who want
 │   ├── main.js                 # Hero switcher, about sketch wipe, projects, rope timeline, lightbox
 │   └── cats.js                 # Cat behaviors, petting interactions, and treat drops
 ├── assets/
-│   ├── photos/                 # Sample hero-1..3.svg, about-photo.svg, about-sketch.svg
-│   ├── certificates/           # Sample cert-1..4.svg placeholders
+│   ├── photos/                 # Safe SVG placeholders (hero-1..3.svg, about-photo.svg, about-sketch.svg)
+│   ├── certificates/           # Safe SVG placeholders (cert-1..4.svg)
 │   ├── icons/                  # Tool & tech stack SVG icons
 │   └── files/                  # Sample resume (sample-resume.html)
 ├── docs/
@@ -50,52 +49,70 @@ This template is designed for students, makers, engineers, or creatives who want
 └── LICENSE                     # MIT License
 ```
 
----
+### Quick Start
 
-## Quick Start
-
-No bundler or `npm install` required — serve the root directory with any static HTTP server:
+Serve the root directory with any static HTTP server:
 
 ```bash
 python -m http.server 8080
 ```
 
-Or using Node.js / VS Code:
+Or:
 
 ```bash
 npx serve .
 ```
 
-Then open `http://localhost:8080` in your browser.
-
----
-
-## Customization Guide
+### Customization Guide (Replacing Placeholders Locally)
 
 | What to Customize | Target Files | Notes |
 | :--- | :--- | :--- |
 | **Identity, Copy & Email** | `index.html`, `projects.html`, `js/intro.js`, `js/main.js` | Replace sample name, bio, timeline entries, and `hello@example.com`. |
-| **Hero Portraits** | `assets/photos/hero-1.svg`–`hero-3.svg`, `index.html` | Swap with transparent cutout `.webp` portraits (`700×997` recommended) and update `data-slides` / `<img>` `src`. |
-| **About Photo & Sketch** | `assets/photos/about-photo.svg`, `about-sketch.svg`, `js/main.js` | Replace with `900×600` images and point `aboutSketchSrc` in `js/main.js` to your sketch file. |
+| **Hero Portraits** | `assets/photos/`, `index.html` | Swap with transparent cutout `.webp` portraits (`700×997` recommended) and update `data-slides` / `<img>` `src`. |
+| **About Photo & Sketch** | `assets/photos/`, `js/main.js` | Replace with `900×600` images and update `aboutSketchSrc` in `js/main.js`. |
 | **Projects & Case Studies** | `index.html`, `projects.html`, `js/main.js` | Update schematic preview tabs and project cards (`All`, `Hardware & IoT`, `Creative`). |
-| **Certificates & Resume** | `assets/certificates/cert-1.svg`–`cert-4.svg`, `assets/files/` | Swap placeholder certificates and replace `sample-resume.html` with your PDF CV. |
-| **Palette & Typography** | `css/styles.css`, `docs/DESIGN.md` | Adjust CSS custom properties while keeping the sketchbook aesthetic consistent. |
+| **Certificates & Resume** | `assets/certificates/`, `assets/files/` | Swap placeholder certificates and replace `sample-resume.html` with your PDF CV. |
+
+### Deploy to Vercel
+
+Import `https://github.com/abingpong/meycoportofolio` at [vercel.com/new](https://vercel.com/new) (or click **Deploy with Vercel** above):
+- **Framework Preset:** `Other`
+- **Build Command & Output Directory:** *(leave empty)*
+
+`vercel.json` automatically configures `/projects` → `/projects.html`, security headers, and immutable asset caching.
 
 ---
 
-## Deploy to Vercel
+## Bahasa Indonesia
 
-Click **Deploy with Vercel** above to clone directly into **your own Vercel account**, or import `https://github.com/abingpong/sketchbook-portfolio-template` at [vercel.com/new](https://vercel.com/new):
+### Gambaran Umum
 
-- **Framework Preset:** `Other`
-- **Build Command:** *(leave empty)*
-- **Output Directory:** *(leave empty)*
+Repositori ini adalah **versi publik yang sudah dibersihkan (sanitized)** dari website portofolio bergaya **Cartoon Pink / Hand-Drawn Sketchbook Pastel** — dibangun murni dengan **HTML, CSS, dan JavaScript tanpa langkah build** (`@abingpong`). Seluruh foto asli, sertifikat asli, CV PDF, dan data pribadi sengaja tidak disertakan (diganti placeholder SVG aman) dan diproteksi di `.gitignore` agar aman dipublikasikan.
 
-`vercel.json` automatically configures `/projects` → `/projects.html`, security headers (`X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`), and immutable caching for `/assets/`.
+### Fitur Utama
+
+- **Intro Buku Sketsa 4 Lembar (`js/intro.js`):** Animasi buka sampul dan lembaran buku sketsa menuju hero (diputar sekali per sesi, bisa dilewati dengan klik/keyboard, serta tombol *Replay Intro* di footer).
+- **Hero Triptych Otomatis:** Susunan foto utama di tengah dengan transisi silang lembut yang diapit ringkasan profil dan sorotan.
+- **Navbar Indeks Buku Sketsa di Sisi Kanan:** Bookmark mengambang vertikal beraksen *washi-tape* dengan indikator aktif pastel serta laci navigasi responsif di ponsel.
+- **Efek Sketsa Pensil & Typewriter (`#about`):** Sapuan diagonal `clip-path` dari sketsa pensil menuju foto utama (klik untuk putar ulang), dilengkapi efek ketik kutipan dan animasi hitung angka.
+- **Switcher Proyek Blueprint + `projects.html`:** Pratinjau skematik 5 tab yang terhubung ke halaman arsip studi kasus dengan filter kategori (`All`, `Hardware & IoT`, `Creative`).
+- **Linimasa Tali SVG (`#journey`):** Tali linimasa yang terurai mengikuti progres gulir (*scroll*) secara berurutan.
+- **Bingkai Sertifikat & Lightbox `<dialog>` (`#certificates`):** Pratinjau sertifikat dalam modal native yang mendukung navigasi keyboard dan klik latar.
+- **Trotoar Kucing Interaktif (`js/cats.js`, `css/cats.css`):** Trotoar selebar layar dengan 5 kucing kartun interaktif (klik untuk menyapa, tekan & tahan untuk mengelus, atau klik jalur trotoar untuk menjatuhkan camilan).
+
+### Menjalankan Secara Lokal & Kustomisasi
+
+Tidak memerlukan `npm install` maupun bundler — buka folder repositori melalui server statis apa pun:
+
+```bash
+python -m http.server 8080
+```
+
+Untuk mengganti placeholder menjadi aset milik sendiri secara lokal (atau untuk deployment privat), lihat tabel pemetaan file pada bagian [Customization Guide](#customization-guide-replacing-placeholders-locally) di atas. File `.gitignore` secara bawaan menahan file `.webp`, `.png`, `.jpg`, `.jpeg`, dan `.pdf` di folder `assets/photos/`, `assets/certificates/`, serta `assets/files/` agar tidak ikut ter-push ke repositori publik.
 
 ---
 
 ## Documentation & License
 
-- Design specifications: [docs/DESIGN.md](docs/DESIGN.md)
+- Design specifications / Spesifikasi desain: [docs/DESIGN.md](docs/DESIGN.md)
 - License: MIT © 2026 [@abingpong](https://github.com/abingpong) — see [LICENSE](LICENSE).
