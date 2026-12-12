@@ -12,3 +12,18 @@ assets/originals/
 Thumbs.db
 desktop.ini
 *.log
+
+# Protect private personal photos, certificates & CV documents from accidental push
+assets/photos/*.webp
+assets/photos/*.png
+assets/photos/*.jpg
+assets/photos/*.jpeg
+assets/certificates/*.webp
+assets/certificates/*.png
+assets/certificates/*.jpg
+assets/certificates/*.jpeg
+assets/files/*.pdf
+assets/files/*.png
+assets/files/*.jpg
+assets/files/*.jpeg
+assets/files/*.webp
